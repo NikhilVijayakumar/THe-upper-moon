@@ -111,34 +111,63 @@ docker-compose up -d
 
 ## Usage
 
-### 1. Install Dependencies
+> **⚠️ Important**: All commands below must be run with the virtual environment activated.
 
-Make sure your virtual environment is activated, then:
+### 1. Activate Virtual Environment
+
+First, activate your virtual environment:
+
+```bash
+source .venv/bin/activate
+```
+
+### 2. Install Dependencies
+
+Install all required dependencies (only needed once or when dependencies change):
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 2. Start the Server
+### 3. Start the Server
+
+Start the FastAPI server with the virtual environment activated:
 
 ```bash
-python -m src.moon.server
+source .venv/bin/activate && python -m src.moon.server
 ```
 
-The server will start on `http://localhost:8000`
-
-### 3. Run the Client Demo
-
-In a separate terminal:
+**To use a different port** (if 8000 is already in use):
 
 ```bash
-python -m src.moon.client_demo
+source .venv/bin/activate && SERVER_PORT=8080 python -m src.moon.server
 ```
 
-### 4. Run Tests
+Or set multiple environment variables:
 
 ```bash
-pytest src/moon/test/ -v
+source .venv/bin/activate && SERVER_PORT=8080 SERVER_RELOAD=false python -m src.moon.server
+```
+
+The server will start on `http://localhost:8000` (or your custom port)
+
+**Available endpoints:**
+- 🚀 Main server: `http://localhost:8000`
+- 📚 API docs: `http://localhost:8000/docs`
+- 🏥 Health check: `http://localhost:8000/health`
+
+### 4. Run the Client Demo
+
+In a **separate terminal**, activate the virtual environment and run the client:
+
+```bash
+source .venv/bin/activate && python -m src.moon.client_demo
+```
+
+### 5. Run Tests
+
+```bash
+source .venv/bin/activate && pytest src/moon/test/ -v
 ```
 
 ## API Endpoints
