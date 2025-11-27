@@ -1,0 +1,5 @@
+commit_message: Data sync
+domain_root_path: data/raw
+output_dir_path: data/processed
+remote_name: minio
+remote_url: s3://mlops-data
