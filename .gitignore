@@ -1,10 +1,6 @@
 /ml_pipelines/config/.env
 /ml_pipelines/config/
-/data/
-/data/
 /.env
-/docker/postgres_data/
-/docker/minio_data/
 /.idea/.gitignore
 /minio/minio_data/.minio.sys/tmp/32b36d77-0fe8-4cc8-9dfd-87ba29698e1d
 /ml_pipelines/config/config.yaml
@@ -13,8 +9,6 @@
 /.idea/modules.xml
 /.idea/inspectionProfiles/profiles_settings.xml
 /.idea/inspectionProfiles/Project_Default.xml
-/python_env.yaml
-/requirements.txt
 /.idea/The-upper-moon.iml
 /.idea/vcs.xml
 /minio/minio_data/.minio.sys/buckets/.bloomcycle.bin/xl.meta
@@ -34,3 +28,4 @@
 /minio/minio_data/mlflow-dvc-bucket/files/md5/f6/2eb59ab49d79c725d3982a6309f855/xl.meta
 /minio_data/
 /postgres_data/
+/.idea/THe-upper-moon.iml
